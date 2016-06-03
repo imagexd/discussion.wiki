@@ -1,6 +1,8 @@
 ## Format
 
-The tutorial consists of lecture segments, followed by hands-on exercises.  We strongly encourage you to bring a laptop with the following software installed in order to participate fully:
+The tutorial consists of lecture segments, followed by hands-on exercises.  We strongly encourage you to bring a laptop with all the required packages installed in order to participate fully.
+
+## Software required
 
  - Python
 
