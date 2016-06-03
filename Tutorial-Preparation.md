@@ -6,7 +6,7 @@ The tutorial consists of lecture segments, followed by hands-on exercises.  We s
 
  - Python
 
-   If you are new to Python, please install the [Anaconda distribution](https://www.continuum.io/downloads) for *Python version 3* (available on OSX, Linux and Windows).  Everyone else, feel free to use your favorite distribution, but please ensure the requirements below are met:
+   If you are new to Python, please install the [Anaconda distribution](https://www.continuum.io/downloads) for **Python version 3** (available on OSX, Linux and Windows).  Everyone else, feel free to use your favorite distribution, but please ensure the requirements below are met:
   
    - `numpy` >= 1.10
    - `scipy` >= 0.15
