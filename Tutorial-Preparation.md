@@ -1,6 +1,19 @@
-## Installation Instructions
+## Format
 
-If you are new to Python, please install the [Anaconda distribution](https://www.continuum.io/downloads) (available on OSX, Linux and Windows).  Everyone else, feel free to use your favorite distribution, but please ensure the requirements below are met.
+The tutorial consists of lecture segments, followed by hands-on exercises.  We strongly encourage you to bring a laptop with the following software installed in order to participate fully:
+
+ - Python
+
+   If you are new to Python, please install the [Anaconda distribution](https://www.continuum.io/downloads) for *Python version 3* (available on OSX, Linux and Windows).  Everyone else, feel free to use your favorite distribution, but please ensure the requirements below are met:
+  
+   - `numpy` >= 1.10
+   - `scipy` >= 0.15
+   - `matplotlib` >= 1.5
+   - `skimage` >= 0.12.
+
+  Below we provide a test script to confirm the version numbers on your system.
+
+ - Git
 
 ## Test your setup
 
@@ -14,7 +27,7 @@ for module in (np, sp, mpl, skimage):
     print(module.__name__, module.__version__)
 ```
 
-On my computer, I see:
+E.g., on my computer, I see:
 
 ```
 numpy 1.11.0
@@ -22,5 +35,3 @@ scipy 0.17.0
 matplotlib 1.5.1
 skimage 0.12.3
 ```
-
-Please make sure you have `numpy` >= 1.10, `scipy` >= 0.15, `matplotlib` >= 1.5, `skimage` >= 0.12.
