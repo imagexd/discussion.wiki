@@ -4,28 +4,28 @@ The tutorial consists of lecture segments, followed by hands-on exercises.  We s
 
 ## Software required
 
- - Python
+- Python
 
-   If you are new to Python, please install the [Anaconda distribution](https://www.continuum.io/downloads) for **Python version 3** (available on OSX, Linux and Windows).  Everyone else, feel free to use your favorite distribution, but please ensure the requirements below are met:
+  If you are new to Python, please install the [Anaconda distribution](https://www.continuum.io/downloads) for **Python version 3** (available on OSX, Linux and Windows).  Everyone else, feel free to use your favorite distribution, but please ensure the requirements below are met:
   
-   - `numpy` >= 1.10
-   - `scipy` >= 0.15
-   - `matplotlib` >= 1.5
-   - `skimage` >= 0.12.
+  - `numpy` >= 1.10
+  - `scipy` >= 0.15
+  - `matplotlib` >= 1.5
+  - `skimage` >= 0.12
+  - `sklearn` >= 0.15
 
-  Below we provide a test script to confirm the version numbers on your system.
-
- - Git
+  In the next section below, we provide a test script to confirm the version numbers on your system.
 
 ## Test your setup
 
-```
+```python
 import numpy as np
 import scipy as sp
 import matplotlib as mpl
 import skimage
+import sklearn
 
-for module in (np, sp, mpl, skimage):
+for module in (np, sp, mpl, skimage, sklearn):
     print(module.__name__, module.__version__)
 ```
 
@@ -36,4 +36,5 @@ numpy 1.11.0
 scipy 0.17.0
 matplotlib 1.5.1
 skimage 0.12.3
+sklearn 0.17.1
 ```
