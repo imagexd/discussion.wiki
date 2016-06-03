@@ -12,7 +12,7 @@ The tutorial consists of lecture segments, followed by hands-on exercises.  We s
   - `scipy` >= 0.15
   - `matplotlib` >= 1.5
   - `skimage` >= 0.12
-  - `sklearn` >= 0.15
+  - `sklearn` >= 0.17
 
   In the next section below, we provide a test script to confirm the version numbers on your system.
 
