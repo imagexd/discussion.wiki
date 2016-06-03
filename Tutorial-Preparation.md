@@ -18,7 +18,13 @@ The tutorial consists of lecture segments, followed by hands-on exercises.  We s
 
 - Jupyter
 
-  The lecture material includes Jupyter notebooks.  Please follow the [Jupyter installation instructions](http://jupyter.readthedocs.io/en/latest/install.html).
+  The lecture material includes Jupyter notebooks.  Please follow the [Jupyter installation instructions](http://jupyter.readthedocs.io/en/latest/install.html), and ensure you have version 4 or later:
+
+  ```bash
+  $ jupyter --version
+  4.1.0
+  ```
+
 
 ## Test your setup
 
